@@ -28,4 +28,4 @@ fi
 cd Ram_scripts/ramulator_pacram
 echo "[INFO] Compiling Ramulator2"
 cmake .
-make -j
+make -j8

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+Q="${LOCALSLURM_DIR:?}"; ids=(); all=0
+for a in "$@"; do case "$a" in -u|--user|--me) all=1;; -*) ;; *) [[ "$a" =~ ^[0-9]+$ ]] && ids+=("$a");; esac; done
+for f in "$Q"/run/*.info; do [[ -e $f ]] || continue; read -r jid pid _ _ < "$f"
+  if (( all )) || [[ " ${ids[*]} " == *" $jid "* ]]; then kill -CONT -- -"$pid" 2>/dev/null; kill -TERM -- -"$pid" 2>/dev/null; fi
+done

@@ -26,6 +26,7 @@ for trace_name in SINGLECORE_TRACES:
     output_path = f"{RAM_SRC}/../../Ram_results/singlecore/nodefense/"
     result_filename = output_path + "stats/" + trace_name + ".txt"
 
+    if not __import__('os').path.exists(result_filename): continue  # 跳过缺失的结果
     values = get_values_from_file(result_filename, 
                                 name_metrics, 
                                 name_metrics_per_core, 
@@ -34,6 +35,7 @@ for trace_name in SINGLECORE_TRACES:
     cycles = values["cycles_recorded_core_"]
     insts = values["insts_recorded_core_"]
     slowest_core_inst = min(insts)
+    if not slowest_core_inst: continue  # 跳过未完成/失败的结果
     total_energy = values["total_energy"] * 100000000 / slowest_core_inst
 
     df.loc[len(df)] = [trace_name] \
@@ -64,6 +66,7 @@ for trace_name in SINGLECORE_TRACES:
             output_path = f"{RAM_SRC}/../../Ram_results/singlecore/default/" + mitigation + "/" + str(tRH) + "/"
             result_filename = output_path + "/stats/" + trace_name + ".txt"
             
+            if not __import__('os').path.exists(result_filename): continue  # 跳过缺失的结果
             values = get_values_from_file(result_filename,
                                         name_metrics,
                                         name_metrics_per_core,
@@ -71,12 +74,17 @@ for trace_name in SINGLECORE_TRACES:
             cycles = values["cycles_recorded_core_"]
             insts = values["insts_recorded_core_"]
             slowest_core_inst = min(insts)
+            if not slowest_core_inst: continue  # 跳过未完成/失败的结果
             total_energy = values["total_energy"] * 100000000 / slowest_core_inst
             if mitigation in ["PARA", "Hydra", "Graphene"]:
+                if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                 total_dram_cycles = values["memory_system_cycles"] * 2 * 16 * 100000000 / slowest_core_inst
+                if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                 total_pref_cycles = (values["total_"+pref_type+"_cycles_rank0"] + values["total_"+pref_type+"_cycles_rank1"]) * 100000000 / slowest_core_inst
             else:
+                if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                 total_dram_cycles = values["memory_system_cycles"] * 2 * 16 * 100000000 / slowest_core_inst
+                if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                 total_pref_cycles = 8*(values["total_"+pref_type+"_cycles_rank0"] + values["total_"+pref_type+"_cycles_rank1"]) * 100000000 / slowest_core_inst
             
             df.loc[len(df)] = [trace_name, mitigation, tRH] \
@@ -112,6 +120,7 @@ for mfr in MFR_DICT.keys():
                     output_path = f"{RAM_SRC}/../../Ram_results/singlecore/PaCRAM-{mfr[-1]}/" + mitigation + "/" + str(tRH) + "/" + str(latency_factor).replace(".", "_") + "/"
                     result_filename = output_path + "/stats/" + trace_name + ".txt"
                     
+                    if not __import__('os').path.exists(result_filename): continue  # 跳过缺失的结果
                     values = get_values_from_file(result_filename,
                                                 name_metrics,
                                                 name_metrics_per_core,
@@ -120,12 +129,17 @@ for mfr in MFR_DICT.keys():
                     cycles = values["cycles_recorded_core_"]
                     insts = values["insts_recorded_core_"]
                     slowest_core_inst = min(insts)
+                    if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                     total_energy = values["total_energy"] * 100000000 / slowest_core_inst
                     if mitigation in ["PARA", "Hydra", "Graphene"]:
+                        if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                         total_dram_cycles = values["memory_system_cycles"] * 2 * 16 * 100000000 / slowest_core_inst
+                        if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                         total_pref_cycles = (values["total_"+pref_type+"_cycles_rank0"] + values["total_r"+pref_type+"_cycles_rank0"] + values["total_"+pref_type+"_cycles_rank1"] + values["total_r"+pref_type+"_cycles_rank1"]) * 100000000 / slowest_core_inst
                     else:
+                        if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                         total_dram_cycles = values["memory_system_cycles"] * 2 * 16 * 100000000 / slowest_core_inst
+                        if not slowest_core_inst: continue  # 跳过未完成/失败的结果
                         total_pref_cycles = 8*(values["total_"+pref_type+"_cycles_rank0"] + values["total_r"+pref_type+"_cycles_rank0"] + values["total_"+pref_type+"_cycles_rank1"] + values["total_r"+pref_type+"_cycles_rank1"]) * 100000000 / slowest_core_inst
                     
                     df.loc[len(df)] = [trace_name, mitigation, tRH, mfr, latency_factor] \

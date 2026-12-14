@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+jid=$1 wd=$2 out=$3 err=$4 name=$5; shift 5; Q="$LOCALSLURM_DIR"
+echo 900 > /proc/self/oom_score_adj 2>/dev/null || true     # OOM 时优先杀仿真，而非系统
+export SLURM_JOB_ID=$jid SLURM_JOBID=$jid SLURM_JOB_NAME=$name SLURM_CPUS_PER_TASK=1 SLURM_NTASKS=1
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+mkdir -p "$(dirname "$out")" "$(dirname "$err")"
+cd "$wd" || { echo "$jid 127 0 $name" >> "$Q/done.log"; rm -f "$Q/run/$jid.info"; exit 1; }
+sb=$(head -n1 "$1" 2>/dev/null)
+if [[ "$sb" == '#!'* && "$sb" != *sh* ]]; then read -ra runner <<< "${sb#\#!}"; else runner=(bash); fi
+st=$(date +%s)
+IO=(); command -v ionice >/dev/null && IO=(ionice -c2 -n7)
+if [[ "$out" == "$err" ]]; then "${IO[@]}" nice -n 5 "${runner[@]}" "$@" >"$out" 2>&1
+else "${IO[@]}" nice -n 5 "${runner[@]}" "$@" >"$out" 2>"$err"; fi
+rc=$?
+echo "$jid $rc $(( $(date +%s)-st )) $name" >> "$Q/done.log"
+rm -f "$Q/run/$jid.info"; exit $rc

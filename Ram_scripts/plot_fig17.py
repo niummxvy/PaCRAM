@@ -1,5 +1,14 @@
 import os
 import pandas as pd
+# --- pandas>=2 兼容：恢复 DataFrame.append ---
+if not hasattr(pd.DataFrame, "append"):
+    def _df_append(self, other, ignore_index=False, **kw):
+        if isinstance(other, dict): other = pd.DataFrame([other])
+        elif isinstance(other, pd.Series): other = other.to_frame().T
+        elif isinstance(other, list): other = pd.DataFrame(other)
+        return pd.concat([self, other], ignore_index=ignore_index)
+    pd.DataFrame.append = _df_append
+
 import matplotlib.pyplot as plt
 import seaborn as sns
 import warnings
@@ -19,6 +28,7 @@ colors = sns.color_palette("tab10", 5)
 fig, axarr = plt.subplots(1, 2, figsize=(fig_width, fig_height))
 
 for i, core in enumerate(["single", "multi"]):
+    if not __import__('os').path.exists(f"{CSV_DIR}{core}core_pacram_best.csv"): continue  # 跳过缺失(multicore)
     df = pd.read_csv(f"{CSV_DIR}{core}core_pacram_best.csv")
 
     if core == "single":

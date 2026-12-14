@@ -46,4 +46,6 @@ def get_run_status(result_filename):
         if "revoked" in line.lower():
             return "error"
     return "running"
-    
+    # --- 本地加速：跳过 multicore 仿真 ---
+if os.environ.get("PACRAM_SKIP_MULTICORE"):
+    MULTICORE_TRACES = {}

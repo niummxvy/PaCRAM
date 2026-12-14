@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+set -u
+Q="${LOCALSLURM_DIR:?}"; MAXJ="${LOCALSLURM_MAX_JOBS:-22}"; RESERVE_KB="${LOCALSLURM_RESERVE_KB:-4194304}"
+wrap=""; out=""; err=""; name="sbatch"; chdir=""; parsable=0; REST=()
+NOVAL=" --parsable --exclusive --requeue --no-requeue --hold --wait --overcommit --oversubscribe --contiguous --test-only --quiet --verbose --no-kill "
+parse_opts(){ REST=(); while [[ $# -gt 0 ]]; do a="$1"; case "$a" in
+  --wrap=*) wrap="${a#*=}";; --wrap) wrap="${2-}"; shift;;
+  -o|--output) out="${2-}"; shift;; --output=*) out="${a#*=}";;
+  -e|--error) err="${2-}"; shift;; --error=*) err="${a#*=}";;
+  -J|--job-name) name="${2-}"; shift;; --job-name=*) name="${a#*=}";;
+  -D|--chdir) chdir="${2-}"; shift;; --chdir=*) chdir="${a#*=}";;
+  --parsable) parsable=1;;
+  --*=*) ;;
+  --*) [[ "$NOVAL" == *" $a "* ]] || shift;;
+  -H|-Q|-v|-W|-O|-s|-h) ;;
+  -[A-Za-z]) shift;;
+  -*) ;;
+  *) REST=("$@"); return;;
+ esac; shift; done; }
+parse_opts "$@"
+script=""; sargs=()
+if [[ -z "$wrap" ]]; then
+  if [[ ${#REST[@]} -gt 0 ]]; then script="${REST[0]}"; sargs=("${REST[@]:1}")
+  else script="$Q/scripts/stdin_$$.sh"; cat > "$script"; fi
+  if [[ -f "$script" ]]; then   # 解析 #SBATCH 指令，命令行优先
+    c_out=$out c_err=$err c_name=$name c_chdir=$chdir; out=""; err=""; name="sbatch"; chdir=""
+    while IFS= read -r d; do read -ra parts <<< "$d"; parse_opts "${parts[@]}"; done \
+      < <(sed -n 's/^#SBATCH[[:space:]]\+//p' "$script")
+    [[ -n $c_out ]] && out=$c_out; [[ -n $c_err ]] && err=$c_err
+    [[ $c_name != sbatch ]] && name=$c_name; [[ -n $c_chdir ]] && chdir=$c_chdir
+  fi
+fi
+# ---- 准入控制：CPU 槽位 + 内存 ----
+exec 9>"$Q/lock"
+while :; do
+  flock 9; now=$(date +%s); running=0; young=0
+  for f in "$Q"/run/*.info; do [[ -e "$f" ]] || continue; read -r _j pid st _n < "$f"
+    if kill -0 "$pid" 2>/dev/null; then running=$((running+1)); (( now-st < 60 )) && young=$((young+1)); else rm -f "$f"; fi
+  done
+  avail=$(awk '/MemAvailable/{print $2}' /proc/meminfo); est=$(cat "$Q/mem_est_kb" 2>/dev/null || echo 2097152)
+  need=$(( RESERVE_KB + est*(young+1) ))
+  if (( running < MAXJ && avail > need )) && [[ ! -e "$Q/PAUSE" ]]; then break; fi
+  flock -u 9; sleep 3
+done
+jid=$(( $(cat "$Q/counter" 2>/dev/null || echo 1000) + 1 )); echo "$jid" > "$Q/counter"
+wd="${chdir:-$PWD}"
+if [[ -n "$wrap" ]]; then script="$Q/scripts/$jid.sh"; printf '#!/bin/bash\n%s\n' "$wrap" > "$script"; sargs=(); fi
+[[ "$script" != /* ]] && script="$PWD/$script"
+[[ -z "$out" ]] && out="slurm-%j.out"; [[ -z "$err" ]] && err="$out"
+sub(){ local s="$1"; s="${s//%j/$jid}"; s="${s//%J/$jid}"; s="${s//%A/$jid}"; s="${s//%a/0}"; s="${s//%x/$name}"; s="${s//%u/${USER:-user}}"; echo "$s"; }
+out=$(sub "$out"); err=$(sub "$err"); [[ "$out" != /* ]] && out="$wd/$out"; [[ "$err" != /* ]] && err="$wd/$err"
+nohup setsid "$Q/bin/_runjob" "$jid" "$wd" "$out" "$err" "$name" "$script" "${sargs[@]}" </dev/null >/dev/null 2>&1 &
+echo "$jid $! $(date +%s) $name" > "$Q/run/$jid.info"
+echo "$jid $(date +%s) $name" >> "$Q/submitted.log"
+flock -u 9
+(( parsable )) && echo "$jid" || echo "Submitted batch job $jid"

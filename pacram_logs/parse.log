@@ -1,0 +1,43 @@
+[INFO] Parsing singlecore results
+[INFO] Parsing multicore results
+Traceback (most recent call last):
+  File "/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/parse_multicore.py", line 14, in <module>
+    num_cores = len(list(MULTICORE_TRACES.values())[0])
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+[INFO] Processing results
+/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/process_results.py:17: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  sc_nd_df.drop(columns=["core_0"], inplace=True)
+/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/process_results.py:24: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  sc_de_df.drop(columns=["core_0"], inplace=True)
+/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/process_results.py:33: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  sc_me_df.drop(columns=["core_0", "mfr", "latency_factor"], inplace=True)
+/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/process_results.py:36: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  sc_me_df.drop(columns=["config_default"], inplace=True)
+/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/process_results.py:81: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  sc_df.drop(columns=list(set(sc_df.columns) - set(["trace", "core_0", "inst_0"])), inplace=True)
+Traceback (most recent call last):
+  File "/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/process_results.py", line 88, in <module>
+    mc_nd_df = pd.read_csv(csv_filename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1876, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 425, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2731, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2998, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/home/user/.local/lib/python3.12/site-packages/pandas/io/common.py", line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/../Ram_results/processed/multicore_nodefense.csv'

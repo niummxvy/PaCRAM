@@ -1,5 +1,14 @@
 import os
 import pandas as pd
+# --- pandas>=2 兼容：恢复 DataFrame.append ---
+if not hasattr(pd.DataFrame, "append"):
+    def _df_append(self, other, ignore_index=False, **kw):
+        if isinstance(other, dict): other = pd.DataFrame([other])
+        elif isinstance(other, pd.Series): other = other.to_frame().T
+        elif isinstance(other, list): other = pd.DataFrame(other)
+        return pd.concat([self, other], ignore_index=ignore_index)
+    pd.DataFrame.append = _df_append
+
 import matplotlib.pyplot as plt
 import seaborn as sns
 import warnings

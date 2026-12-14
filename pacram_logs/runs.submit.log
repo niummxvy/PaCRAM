@@ -1,0 +1,1655 @@
+[INFO] Running Ramulator nodefense runs
+[INFO] All no defense runs are started.
+[INFO] Running Ramulator default runs
+[INFO] All default mitigation runs are started.
+[INFO] Running Ramulator mechanism runs
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_dblp, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = gups, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = gups, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_dserver, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 505.mcf, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch6, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 502.gcc, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 523.xalancbmk, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 538.imagick, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 544.nab, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = bfs_ny, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 531.deepsjeng, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = jp2_decode, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpcc64, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 435.gromacs, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 434.zeusmp, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_encode, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = RFM, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = RFM, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 471.omnetpp, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PARA, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 450.soplex, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PARA, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PARA, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = h264_decode, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = RFM, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 429.mcf, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PARA, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = RFM, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 519.lbm, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = 557.xz, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 557.xz, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 557.xz, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PARA, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = RFM, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = tpch2, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PARA, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PARA, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PARA, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PARA, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PARA, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PARA, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Graphene, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Graphene, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Graphene, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Graphene, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Graphene, tRH = 64, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Graphene, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Hydra, tRH = 1024, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Hydra, tRH = 512, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Hydra, tRH = 256, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Hydra, tRH = 128, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Hydra, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = Hydra, tRH = 32, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = RFM, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = RFM, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = RFM, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = RFM, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = RFM, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = RFM, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PRAC, tRH = 1024, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PRAC, tRH = 512, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PRAC, tRH = 256, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PRAC, tRH = 128, latency_factor = 0.27
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PRAC, tRH = 64, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_eserver, mitigation = PRAC, tRH = 32, latency_factor = 0.27
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PARA, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PARA, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PARA, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = RFM, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = RFM, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = RFM, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = RFM, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = RFM, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_abgsave, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PARA, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PARA, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PARA, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = RFM, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = RFM, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = RFM, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = RFM, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = RFM, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_cserver, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PARA, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = RFM, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 473.astar, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PARA, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PARA, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PARA, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = RFM, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = RFM, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = RFM, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = RFM, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = RFM, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 481.wrf, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PARA, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PARA, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PARA, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = RFM, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = RFM, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = RFM, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = RFM, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = RFM, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = ycsb_bserver, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PARA, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PARA, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PARA, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PARA, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = RFM, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = RFM, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = RFM, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = RFM, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = RFM, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 520.omnetpp, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PARA, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PARA, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PARA, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PARA, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Hydra, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Hydra, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = Hydra, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = RFM, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = RFM, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = RFM, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = RFM, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = RFM, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = RFM, tRH = 32, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PRAC, tRH = 1024, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PRAC, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PRAC, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PRAC, tRH = 128, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PRAC, tRH = 64, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 433.milc, mitigation = PRAC, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = PARA, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = PARA, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = PARA, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = PARA, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = PARA, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = PARA, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Graphene, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Graphene, tRH = 512, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Graphene, tRH = 256, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Graphene, tRH = 128, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Graphene, tRH = 64, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Graphene, tRH = 32, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Hydra, tRH = 1024, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Hydra, tRH = 512, latency_factor = 0.36
+Running: mfr = Mfr. H, trace = 462.libquantum, mitigation = Hydra, tRH = 256, latency_factor = 0.36
+[INFO] Maximum Slurm Job limit (30) reached. Retrying in 5 seconds

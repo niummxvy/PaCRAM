@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# 本地 srun：阻塞运行，先按 CPU 槽位/内存排队，再执行；排队期间也会被 squeue 统计
+Q="${LOCALSLURM_DIR:?}"; MAXJ="${LOCALSLURM_MAX_JOBS:-22}"; RESERVE_KB="${LOCALSLURM_RESERVE_KB:-4194304}"
+name=srun
+while [[ $# -gt 0 ]]; do case "$1" in
+  --job-name=*) name="${1#*=}";; -J) name="${2-}"; shift;;
+  --*) ;; -[A-Za-z]) shift;; -*) ;; *) break;;
+esac; shift; done
+[[ $# -gt 0 ]] || { echo "srun: no command" >&2; exit 1; }
+exec 9>"$Q/lock"; flock 9
+jid=$(( $(cat "$Q/counter" 2>/dev/null || echo 1000) + 1 )); echo "$jid" > "$Q/counter"
+echo "$jid $$ $(date +%s) $name" > "$Q/pend/$jid.info"
+echo "$jid $(date +%s) $name" >> "$Q/submitted.log"
+flock -u 9
+while :; do
+  flock 9; now=$(date +%s); running=0; young=0
+  for f in "$Q"/run/*.info; do [[ -e "$f" ]] || continue; read -r _j pid st _n < "$f"
+    if kill -0 "$pid" 2>/dev/null; then running=$((running+1)); (( now-st < 60 )) && young=$((young+1)); else rm -f "$f"; fi
+  done
+  avail=$(awk '/MemAvailable/{print $2}' /proc/meminfo); est=$(cat "$Q/mem_est_kb" 2>/dev/null || echo 2097152)
+  if (( running < MAXJ && avail > RESERVE_KB + est*(young+1) )) && [[ ! -e "$Q/PAUSE" ]]; then break; fi
+  flock -u 9; sleep 3
+done
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 SLURM_JOB_ID=$jid
+IO=(); command -v ionice >/dev/null && IO=(ionice -c2 -n7)
+setsid "${IO[@]}" nice -n 5 "$@" 9>&- &
+cpid=$!
+echo 900 > /proc/$cpid/oom_score_adj 2>/dev/null || true
+echo "$jid $cpid $(date +%s) $name" > "$Q/run/$jid.info"; rm -f "$Q/pend/$jid.info"
+flock -u 9; exec 9>&-
+st=$(date +%s); wait "$cpid"; rc=$?
+echo "$jid $rc $(( $(date +%s)-st )) $name" >> "$Q/done.log"
+rm -f "$Q/run/$jid.info"; exit $rc

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+Q="${LOCALSLURM_DIR:?}"; hdr=1; fmt=""
+while [[ $# -gt 0 ]]; do case "$1" in -h|--noheader) hdr=0;; -o|--format|-O|--Format) fmt="${2-}"; shift;;
+  --format=*|--Format=*) fmt="${1#*=}";; esac; shift; done
+(( hdr )) && echo "JOBID PARTITION NAME USER ST TIME NODES NODELIST"
+for f in "$Q"/run/*.info "$Q"/pend/*.info; do [[ -e $f ]] || continue; read -r jid pid st nm < "$f"; kill -0 "$pid" 2>/dev/null || continue
+  if [[ -n "$fmt" ]]; then l=$(sed -E 's/%\.?[0-9]*([a-zA-Z])/%\1/g' <<< "$fmt")
+    l="${l//%i/$jid}"; l="${l//%A/$jid}"; l="${l//%j/$nm}"; l="${l//%T/RUNNING}"; l="${l//%t/R}"; l="${l//%u/${USER:-user}}"; echo "$l"
+  else echo "$jid local $nm ${USER:-user} R 0:00 1 localhost"; fi
+done

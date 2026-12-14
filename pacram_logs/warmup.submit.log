@@ -1,0 +1,152 @@
+[INFO] Running Ramulator warmup runs
+Running: checkpoint for trace = 470.lbm
+Running: checkpoint for trace = 483.xalancbmk
+Running: checkpoint for trace = 456.hmmer
+Running: checkpoint for trace = 502.gcc
+Running: checkpoint for trace = ycsb_bserver
+Running: checkpoint for trace = 481.wrf
+Running: checkpoint for trace = bfs_dblp
+Running: checkpoint for trace = 458.sjeng
+Running: checkpoint for trace = jp2_decode
+Running: checkpoint for trace = wc_8443
+Running: checkpoint for trace = ycsb_dserver
+Running: checkpoint for trace = 436.cactusADM
+Running: checkpoint for trace = 557.xz
+Running: checkpoint for trace = tpch2
+Running: checkpoint for trace = 462.libquantum
+Running: checkpoint for trace = 508.namd
+Running: checkpoint for trace = tpch17
+Running: checkpoint for trace = 538.imagick
+Running: checkpoint for trace = 433.milc
+Running: checkpoint for trace = 526.blender
+Running: checkpoint for trace = h264_decode
+Running: checkpoint for trace = jp2_encode
+Running: checkpoint for trace = wc_map0
+Running: checkpoint for trace = grep_map0
+Running: checkpoint for trace = ycsb_aserver
+Running: checkpoint for trace = 525.x264
+Running: checkpoint for trace = 450.soplex
+Running: checkpoint for trace = 447.dealII
+Running: checkpoint for trace = 523.xalancbmk
+Running: checkpoint for trace = gups
+Running: checkpoint for trace = 403.gcc
+Running: checkpoint for trace = 531.deepsjeng
+Running: checkpoint for trace = tpcc64
+Running: checkpoint for trace = 435.gromacs
+Running: checkpoint for trace = 549.fotonik3d
+Running: checkpoint for trace = 444.namd
+Running: checkpoint for trace = ycsb_cserver
+Running: checkpoint for trace = 401.bzip2
+Running: checkpoint for trace = 511.povray
+Running: checkpoint for trace = 544.nab
+Running: checkpoint for trace = ycsb_eserver
+Running: checkpoint for trace = 434.zeusmp
+Running: checkpoint for trace = 519.lbm
+Running: checkpoint for trace = tpch6
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = 510.parest
+Running: checkpoint for trace = 445.gobmk
+Running: checkpoint for trace = 459.GemsFDTD
+Running: checkpoint for trace = 473.astar
+Running: checkpoint for trace = 464.h264ref
+Running: checkpoint for trace = 471.omnetpp
+Running: checkpoint for trace = bfs_ny
+Running: checkpoint for trace = 520.omnetpp
+Running: checkpoint for trace = 437.leslie3d
+Running: checkpoint for trace = ycsb_abgsave
+Running: checkpoint for trace = 505.mcf
+Running: checkpoint for trace = 507.cactuBSSN
+Running: checkpoint for trace = 482.sphinx3
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = h264_encode
+Running: checkpoint for trace = 541.leela
+Running: checkpoint for trace = 500.perlbench
+Running: checkpoint for trace = 429.mcf
+Running: checkpoint for trace = bfs_cm2003
+Running: checkpoint for trace = HHHH_0
+Running: checkpoint for trace = HHHH_1
+Running: checkpoint for trace = HHHH_2
+Running: checkpoint for trace = HHHH_3
+Running: checkpoint for trace = HHHH_4
+Running: checkpoint for trace = HHHH_5
+Running: checkpoint for trace = HHHH_6
+Running: checkpoint for trace = HHHH_7
+Running: checkpoint for trace = HHHH_8
+Running: checkpoint for trace = HHHH_9
+Running: checkpoint for trace = MMMM_10
+Running: checkpoint for trace = MMMM_11
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMMM_12
+Running: checkpoint for trace = MMMM_13
+Running: checkpoint for trace = MMMM_14
+Running: checkpoint for trace = MMMM_15
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMMM_16
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMMM_17
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMMM_18
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMMM_19
+Running: checkpoint for trace = LLLL_20
+Running: checkpoint for trace = LLLL_21
+Running: checkpoint for trace = LLLL_22
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLLL_23
+Running: checkpoint for trace = LLLL_24
+Running: checkpoint for trace = LLLL_25
+Running: checkpoint for trace = LLLL_26
+Running: checkpoint for trace = LLLL_27
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLLL_28
+Running: checkpoint for trace = LLLL_29
+Running: checkpoint for trace = HHMM_30
+Running: checkpoint for trace = HHMM_31
+Running: checkpoint for trace = HHMM_32
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = HHMM_33
+Running: checkpoint for trace = HHMM_34
+Running: checkpoint for trace = HHMM_35
+Running: checkpoint for trace = HHMM_36
+Running: checkpoint for trace = HHMM_37
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = HHMM_38
+Running: checkpoint for trace = HHMM_39
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMLL_40
+Running: checkpoint for trace = MMLL_41
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMLL_42
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMLL_43
+Running: checkpoint for trace = MMLL_44
+Running: checkpoint for trace = MMLL_45
+Running: checkpoint for trace = MMLL_46
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = MMLL_47
+Running: checkpoint for trace = MMLL_48
+Running: checkpoint for trace = MMLL_49
+Running: checkpoint for trace = LLHH_50
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_51
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_52
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_53
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_54
+Running: checkpoint for trace = LLHH_55
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_56
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_57
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_58
+[INFO] Maximum Slurm Job limit (22) reached. Retrying in 5 seconds
+Running: checkpoint for trace = LLHH_59
+[INFO] All checkpoint runs are started
