@@ -1,0 +1,136 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/505.mcf
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 1
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 383
+nRFM1: 471
+nRRFM1: 471
+nRFMsb: 416
+nRRFMsb: 416
+nRFC1: 471
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 170000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 180000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 190000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 200000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 210000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 220000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 230000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 240000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 250000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 260000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 1688909219
+  cycles_recorded_core_0: 266725302
+  memory_requests_recorded_core_0: 4623192
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 42439
+  llc_read_misses: 1159526
+  llc_read_access: 4185024
+  llc_write_misses: 2
+  llc_write_access: 480607
+  llc_eviction: 1117089
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 8077
+  total_num_read_requests: 1117089
+  memory_system_cycles: 100021988
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 74160807
+    total_energy_rank1: 6550345.5988750001
+    total_background_energy_rank1: 3745547.1335625001
+    pre_background_energy_rank0: 680854.58325000003
+    act_background_energy_rank0: 3065620.8403125
+    total_energy_rank0: 6571719.4273125008
+    total_cmd_energy_rank0: 2825244.0037500001
+    pre_background_energy_rank1: 691048.89524999994
+    total_background_energy_rank0: 3746475.4235625002
+    total_vrr_energy: 299092.71906249999
+    active_cycles_rank0: 74430855
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 0
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 44612606
+    total_rvrr_cycles_rank1: 0
+    total_rvrr_cycles_rank0: 0
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 42396185
+    total_cmd_energy_rank1: 2804798.4653125
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 7492022.5571250003
+    idle_cycles_rank1: 18305931
+    total_cmd_energy: 5630042.4690624997
+    act_background_energy_rank1: 3054498.2383125001
+    idle_cycles_rank0: 18035883
+    total_energy: 13122065.026187502
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 23576
+    controller_num_row_hits: 579212
+    controller_core_row_conflicts_0: 20273
+    controller_num_row_misses: 545943
+    controller_core_row_misses_0: 538131
+    controller_core_row_hits_0: 578947
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 187915
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: PARA
+      rvrr_counter: 0
+      vrr_counter: 227177
+
+
+

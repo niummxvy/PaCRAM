@@ -1,0 +1,156 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/tpch6
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.27
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 191
+nRFM1: 471
+nRRFM1: 235
+nRFMsb: 416
+nRRFMsb: 208
+nRFC1: 471
+------------------------------------
+Hydra: Initialized
+num_ranks:                  2
+num_banks_per_rank:         32
+num_rows_per_bank:          65536
+num_cls:                    128
+m_tracking_threshold:       59
+m_group_threshold:          47
+m_row_group_size:           128
+m_reset_period_ns:          32000000
+m_rcc_num_per_rank:         4096
+m_rcc_policy:               RANDOM
+m_row_address_bits:         16
+m_bank_address_bits:        5
+m_counter_bits:             8
+m_rcc_index_bits:           8
+m_rcc_set_num:              256
+m_rcc_tag_row_bits:         8
+m_rcc_tag_bits:             13
+m_gct_entries_per_bank:     512
+m_gct_index_bits:           9
+m_total_rct_cl_size:        1024
+m_total_rct_row_size:       8
+m_rct_per_row:              8192
+m_rct_per_cl:               64
+m_group_rct_cl_size:        2
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 63563179
+  cycles_recorded_core_0: 38206695
+  memory_requests_recorded_core_0: 226022
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000002
+  llc_mshr_unavailable: 545900
+  llc_read_misses: 645481
+  llc_read_access: 696537
+  llc_write_misses: 5450
+  llc_write_access: 75385
+  llc_eviction: 94405
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 46838
+  total_num_read_requests: 105031
+  memory_system_cycles: 14327511
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 11388266
+    total_energy_rank1: 919844.61725000001
+    total_background_energy_rank1: 539167.46962500003
+    pre_background_energy_rank0: 76684.972500000018
+    act_background_energy_rank0: 461884.07993750006
+    total_energy_rank0: 918755.90600000019
+    total_cmd_energy_rank0: 380186.85356250004
+    pre_background_energy_rank1: 70113.263750000013
+    total_background_energy_rank0: 538569.0524375001
+    total_vrr_energy: 593.76968749999992
+    active_cycles_rank0: 11214181
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 0
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 83111
+    total_rvrr_cycles_rank1: 0
+    total_rvrr_cycles_rank0: 0
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 89622
+    total_cmd_energy_rank1: 380677.14762499998
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 1077736.5220625
+    idle_cycles_rank1: 1857305
+    total_cmd_energy: 760864.00118750008
+    act_background_energy_rank1: 469054.20587500004
+    idle_cycles_rank0: 2031390
+    total_energy: 1838600.5232500001
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 36916
+    controller_num_row_hits: 73471
+    controller_core_row_conflicts_0: 12592
+    controller_num_row_misses: 80028
+    controller_core_row_misses_0: 50158
+    controller_core_row_hits_0: 54841
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 19693
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: Hydra
+      hydra_rctct_check: 594
+      hydra_num_rcc_miss: 594
+      hydra_gct_check: 79434
+      hydra_num_eviction: 0
+      hydra_num_write_req: 1068
+      hydra_num_read_req: 594
+      hydra_num_initialization: 534
+      hydra_num_vrr_rct: 0
+      hydra_num_vrr: 451
+      hydra_rct_check: 594
+      hydra_rcc_check: 16956
+      rvrr_counter: 0
+      vrr_counter: 451
+
+
+

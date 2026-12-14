@@ -1,0 +1,132 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/tpch17
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.27
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 191
+nRFM1: 471
+nRRFM1: 235
+nRFMsb: 416
+nRRFMsb: 208
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 624814067
+  cycles_recorded_core_0: 165767372
+  memory_requests_recorded_core_0: 1802368
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000002
+  llc_mshr_unavailable: 660
+  llc_read_misses: 787350
+  llc_read_access: 1264893
+  llc_write_misses: 3917
+  llc_write_access: 538135
+  llc_eviction: 789775
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 275191
+  total_num_read_requests: 790532
+  memory_system_cycles: 62162765
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 40695744
+    total_energy_rank1: 4107398.3615624998
+    total_background_energy_rank1: 2309288.4237500001
+    pre_background_energy_rank0: 648690.75274999999
+    act_background_energy_rank0: 1659180.9397500001
+    total_energy_rank0: 4102674.4459375003
+    total_cmd_energy_rank0: 1794802.7534375002
+    pre_background_energy_rank1: 633132.46774999995
+    total_background_energy_rank0: 2307871.6924999999
+    total_vrr_energy: 39640.380312499998
+    active_cycles_rank0: 40283604
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 20318.639687499999
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 5772959
+    total_rvrr_cycles_rank1: 2992779
+    total_rvrr_cycles_rank0: 2918098
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 5758788
+    total_cmd_energy_rank1: 1798109.9378124999
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 4617160.11625
+    idle_cycles_rank1: 16771721
+    total_cmd_energy: 3592912.6912500001
+    act_background_energy_rank1: 1676155.9560000002
+    idle_cycles_rank0: 17183861
+    total_energy: 8210072.8075000001
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 155144
+    controller_num_row_hits: 613921
+    controller_core_row_conflicts_0: 61968
+    controller_num_row_misses: 451665
+    controller_core_row_misses_0: 301726
+    controller_core_row_hits_0: 488669
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 180985
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: PARA
+      rvrr_counter: 30947
+      vrr_counter: 30109
+
+
+

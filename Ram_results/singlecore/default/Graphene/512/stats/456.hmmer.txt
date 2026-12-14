@@ -1,0 +1,113 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/456.hmmer
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 1
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 383
+nRFM1: 471
+nRRFM1: 471
+nRFMsb: 416
+nRRFMsb: 416
+nRFC1: 471
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 26961852
+  cycles_recorded_core_0: 38234888
+  memory_requests_recorded_core_0: 551236
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 1784
+  llc_read_misses: 50791
+  llc_read_access: 285549
+  llc_write_misses: 13055
+  llc_write_access: 267471
+  llc_eviction: 57779
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 43301
+  total_num_read_requests: 62061
+  memory_system_cycles: 14338083
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 6121392
+    total_energy_rank1: 893223.28568750015
+    total_background_energy_rank1: 521426.19825000002
+    pre_background_energy_rank0: 258472.92875000002
+    act_background_energy_rank0: 263939.30262500001
+    total_energy_rank0: 891199.12412500009
+    total_cmd_energy_rank0: 368786.89275000012
+    pre_background_energy_rank1: 269301.36524999997
+    total_background_energy_rank0: 522412.23137500003
+    total_vrr_energy: 804.41968750000001
+    active_cycles_rank0: 6408238
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 0
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 111836
+    total_rvrr_cycles_rank1: 0
+    total_rvrr_cycles_rank0: 0
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 122177
+    total_cmd_energy_rank1: 371797.08743750007
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 1043838.4296250001
+    idle_cycles_rank1: 7133811
+    total_cmd_energy: 740583.98018750013
+    act_background_energy_rank1: 252124.83300000001
+    idle_cycles_rank0: 6846965
+    total_energy: 1784422.4098125002
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 79980
+    controller_num_row_hits: 17057
+    controller_core_row_conflicts_0: 39781
+    controller_num_row_misses: 88210
+    controller_core_row_misses_0: 48206
+    controller_core_row_hits_0: 13760
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 3815
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: Graphene
+      rvrr_counter: 0
+      vrr_counter: 611
+
+
+

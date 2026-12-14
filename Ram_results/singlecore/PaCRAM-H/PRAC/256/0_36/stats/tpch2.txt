@@ -1,0 +1,133 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/tpch2
+[Ramulator::DDR5-VRR] <PRAC ENABLED> Timings are updated automatically. 
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 560
+[Ramulator::DDR5-VRR] nRFMsb: 480
+latency_factor_vrr: 0.36
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 58
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 267
+nRFM1: 560
+nRRFM1: 390
+nRFMsb: 480
+nRRFMsb: 334
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 1
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 777770399
+  cycles_recorded_core_0: 158594796
+  memory_requests_recorded_core_0: 2205516
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 793995
+  llc_read_misses: 1744224
+  llc_read_access: 2292019
+  llc_write_misses: 15052
+  llc_write_access: 707492
+  llc_eviction: 964875
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 431420
+  total_num_read_requests: 965055
+  memory_system_cycles: 59473049
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 40578092
+    total_energy_rank1: 4071395.7979999995
+    total_background_energy_rank1: 2214836.2874999996
+    pre_background_energy_rank0: 514266.06050000008
+    act_background_energy_rank0: 1703361.1646875001
+    total_energy_rank0: 4104171.1956874998
+    total_cmd_energy_rank0: 1886543.9704999998
+    pre_background_energy_rank1: 543526.12324999995
+    total_background_energy_rank0: 2217627.2251875
+    total_vrr_energy: 0
+    active_cycles_rank0: 41356265
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 0
+    total_rrfm_cycles_rank0: 9360
+    total_rrfm_energy: 2059.1999999999998
+    total_vrr_cycles_rank0: 0
+    total_rvrr_cycles_rank1: 0
+    total_rvrr_cycles_rank0: 0
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 0
+    total_cmd_energy_rank1: 1856559.5104999999
+    total_rrfm_cycles_rank1: 9360
+    total_background_energy: 4432463.5126874996
+    idle_cycles_rank1: 14398043
+    total_cmd_energy: 3743103.4809999997
+    act_background_energy_rank1: 1671310.1642499999
+    idle_cycles_rank0: 13622942
+    total_energy: 8175566.9936874993
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: PRACDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 225366
+    controller_num_row_hits: 837033
+    controller_core_row_conflicts_0: 73706
+    controller_num_row_misses: 559201
+    controller_core_row_misses_0: 351498
+    controller_core_row_hits_0: 613316
+    rrfm_counter: 48
+    rfm_counter: 0
+    BHScheduler:
+      impl: PRACScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 242839
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: PRAC
+      prac_num_recovery: 6
+
+
+

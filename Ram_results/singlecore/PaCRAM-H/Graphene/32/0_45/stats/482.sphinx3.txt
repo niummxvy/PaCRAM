@@ -1,0 +1,132 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/482.sphinx3
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.45
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 238
+nRFM1: 471
+nRRFM1: 293
+nRFMsb: 416
+nRRFMsb: 259
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 351953847
+  cycles_recorded_core_0: 165682599
+  memory_requests_recorded_core_0: 1410265
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000002
+  llc_mshr_unavailable: 18642
+  llc_read_misses: 1270972
+  llc_read_access: 1341567
+  llc_write_misses: 1695
+  llc_write_access: 87340
+  llc_eviction: 1254024
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 77860
+  total_num_read_requests: 1254021
+  memory_system_cycles: 62130975
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 54065845
+    total_energy_rank1: 4234233.7528125001
+    total_background_energy_rank1: 2354136.7859375002
+    pre_background_energy_rank0: 127036.56425
+    act_background_energy_rank0: 2227124.1913749999
+    total_energy_rank0: 4236001.6143749999
+    total_cmd_energy_rank0: 1881840.8587500001
+    pre_background_energy_rank1: 127299.79500000001
+    total_background_energy_rank0: 2354160.7556249998
+    total_vrr_energy: 20659.498749999999
+    active_cycles_rank0: 54072818
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 41862.638124999998
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 2994294
+    total_rvrr_cycles_rank1: 5947382
+    total_rvrr_cycles_rank0: 6230840
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 3015742
+    total_cmd_energy_rank1: 1880096.9668750002
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 4708297.5415624995
+    idle_cycles_rank1: 3372180
+    total_cmd_energy: 3761937.8256250005
+    act_background_energy_rank1: 2226836.9909375003
+    idle_cycles_rank0: 3365207
+    total_energy: 8470235.3671875
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 165886
+    controller_num_row_hits: 775247
+    controller_core_row_conflicts_0: 96289
+    controller_num_row_misses: 556622
+    controller_core_row_misses_0: 481758
+    controller_core_row_hits_0: 772251
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 218475
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: Graphene
+      rvrr_counter: 51169
+      vrr_counter: 15692
+
+
+

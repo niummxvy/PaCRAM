@@ -4,3 +4,21 @@ Ram_results
 Ram_plots
 *.tar.gz
 __pycache__
+# --- 本地复现产物（不上传） ---
+*.tar.gz
+Ram_scripts/ramulator_pacram/cputraces/
+Ram_scripts/ramulator_pacram/checkpoints/
+Ram_scripts/ramulator_pacram/build/
+Ram_scripts/ramulator_pacram/ramulator2
+Ram_scripts/ramulator_pacram/libramulator*
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+DB_results/
+.localslurm/
+pacram_logs/
+.setup_done
+.warmup_done
+.runs_done
+*.bak
+.~lock.*

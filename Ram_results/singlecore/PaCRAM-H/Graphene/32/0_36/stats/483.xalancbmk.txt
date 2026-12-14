@@ -1,0 +1,129 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/483.xalancbmk
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.36
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 215
+nRFM1: 471
+nRRFM1: 264
+nRFMsb: 416
+nRRFMsb: 233
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 451439462
+  cycles_recorded_core_0: 139862192
+  memory_requests_recorded_core_0: 1824797
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000001
+  llc_mshr_unavailable: 1822423
+  llc_read_misses: 3141739
+  llc_read_access: 3598760
+  llc_write_misses: 828
+  llc_write_access: 48460
+  llc_eviction: 1319805
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 33280
+  total_num_read_requests: 1320144
+  memory_system_cycles: 52448322
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 46719163
+    total_energy_rank1: 3687151.1604375001
+    total_background_energy_rank1: 1990969.7458125001
+    pre_background_energy_rank0: 77242.426749999999
+    act_background_energy_rank0: 1912769.5353125003
+    total_energy_rank0: 3685842.7173125008
+    total_cmd_energy_rank0: 1695830.7552500002
+    pre_background_energy_rank1: 66724.219750000004
+    total_background_energy_rank0: 1990011.9620625004
+    total_vrr_energy: 52978.474999999999
+    active_cycles_rank0: 46440535
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 28807.178124999999
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 7722429
+    total_rvrr_cycles_rank1: 4200025
+    total_rvrr_cycles_rank0: 4180245
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 7689491
+    total_cmd_energy_rank1: 1696181.414625
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 3980981.7078750003
+    idle_cycles_rank1: 1767529
+    total_cmd_energy: 3392012.1698750001
+    act_background_energy_rank1: 1924245.5260625002
+    idle_cycles_rank0: 2046157
+    total_energy: 7372993.8777500009
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 221212
+    controller_num_row_hits: 668536
+    controller_core_row_conflicts_0: 192310
+    controller_num_row_misses: 684878
+    controller_core_row_misses_0: 653079
+    controller_core_row_hits_0: 667055
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 132557
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: Graphene
+      rvrr_counter: 38978
+      vrr_counter: 40240
+
+
+

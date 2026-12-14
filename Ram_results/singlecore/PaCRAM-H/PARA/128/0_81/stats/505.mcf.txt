@@ -1,0 +1,132 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/505.mcf
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.81
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 333
+nRFM1: 471
+nRRFM1: 409
+nRFMsb: 416
+nRRFMsb: 361
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 1062524497
+  cycles_recorded_core_0: 165783792
+  memory_requests_recorded_core_0: 4623192
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 35985
+  llc_read_misses: 1153072
+  llc_read_access: 4178570
+  llc_write_misses: 2
+  llc_write_access: 480607
+  llc_eviction: 1117089
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 8077
+  total_num_read_requests: 1117089
+  memory_system_cycles: 62168922
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 46876407
+    total_energy_rank1: 4177412.605250001
+    total_background_energy_rank1: 2330749.1370625002
+    pre_background_energy_rank0: 394063.98275000008
+    act_background_energy_rank0: 1937228.1555625
+    total_energy_rank0: 4194721.8408750007
+    total_cmd_energy_rank0: 1863429.7025625005
+    pre_background_energy_rank1: 400027.12375000009
+    total_background_energy_rank0: 2331292.1383125
+    total_vrr_energy: 24757.957812500001
+    active_cycles_rank0: 47034371
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 110060.5584375
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 3635819
+    total_rvrr_cycles_rank1: 15458859
+    total_rvrr_cycles_rank0: 16558758
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 3566496
+    total_cmd_energy_rank1: 1846663.4681875005
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 4662041.2753750002
+    idle_cycles_rank1: 10596745
+    total_cmd_energy: 3710093.170750001
+    act_background_energy_rank1: 1930722.0133125
+    idle_cycles_rank0: 10438781
+    total_energy: 8372134.4461250016
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 41740
+    controller_num_row_hits: 636993
+    controller_core_row_conflicts_0: 36804
+    controller_num_row_misses: 488165
+    controller_core_row_misses_0: 480458
+    controller_core_row_hits_0: 636623
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 206155
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: PARA
+      rvrr_counter: 96149
+      vrr_counter: 18805
+
+
+

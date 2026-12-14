@@ -1,0 +1,132 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/437.leslie3d
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.27
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 191
+nRFM1: 471
+nRRFM1: 235
+nRFMsb: 416
+nRRFMsb: 208
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 479225895
+  cycles_recorded_core_0: 161436555
+  memory_requests_recorded_core_0: 1627838
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 4794
+  llc_read_misses: 1135912
+  llc_read_access: 1286999
+  llc_write_misses: 3776
+  llc_write_access: 345633
+  llc_eviction: 1134891
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 333749
+  total_num_read_requests: 1134891
+  memory_system_cycles: 60538708
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 47554780
+    total_energy_rank1: 4170968.2047500005
+    total_background_energy_rank1: 2276189.0007500001
+    pre_background_energy_rank0: 318330.83875000005
+    act_background_energy_rank0: 1957784.9191875001
+    total_energy_rank0: 4175601.2294375002
+    total_cmd_energy_rank0: 1899485.4715000002
+    pre_background_energy_rank1: 317526.49949999998
+    total_background_energy_rank0: 2276115.7579375003
+    total_vrr_energy: 33095.748124999998
+    active_cycles_rank0: 47533473
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 15842.853125
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 4877122
+    total_rvrr_cycles_rank1: 2290854
+    total_rvrr_cycles_rank0: 2317976
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 4750732
+    total_cmd_energy_rank1: 1894779.2040000001
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 4552304.7586874999
+    idle_cycles_rank1: 8411298
+    total_cmd_energy: 3794264.6755000004
+    act_background_energy_rank1: 1958662.5012500002
+    idle_cycles_rank0: 8432605
+    total_energy: 8346569.4341875007
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 425990
+    controller_num_row_hits: 762888
+    controller_core_row_conflicts_0: 203330
+    controller_num_row_misses: 705732
+    controller_core_row_misses_0: 490336
+    controller_core_row_hits_0: 644539
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 176934
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: PARA
+      rvrr_counter: 24130
+      vrr_counter: 25138
+
+
+

@@ -1,0 +1,133 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/520.omnetpp
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.45
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 238
+nRFM1: 471
+nRRFM1: 293
+nRFMsb: 416
+nRRFMsb: 259
+nRFC1: 471
+RFMManager: 6
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 483063788
+  cycles_recorded_core_0: 167933476
+  memory_requests_recorded_core_0: 2928719
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000003
+  llc_mshr_unavailable: 9250
+  llc_read_misses: 927621
+  llc_read_access: 1980711
+  llc_write_misses: 496
+  llc_write_access: 957258
+  llc_eviction: 918856
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 442991
+  total_num_read_requests: 918857
+  memory_system_cycles: 62975054
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 57344184
+    total_energy_rank1: 4757949.1486249994
+    total_background_energy_rank1: 2406767.5432499996
+    pre_background_energy_rank0: 62244.842500000006
+    act_background_energy_rank0: 2345517.5777500002
+    total_energy_rank0: 4774928.3043750003
+    total_cmd_energy_rank0: 2367165.8841249999
+    pre_background_energy_rank1: 44903.964750000006
+    total_background_energy_rank0: 2407762.42025
+    total_vrr_energy: 0
+    active_cycles_rank0: 56947316
+    total_rfm_cycles_rank0: 10967840
+    total_rvrr_energy: 0
+    total_rrfm_cycles_rank0: 3855992
+    total_rrfm_energy: 207706.345
+    total_vrr_cycles_rank0: 0
+    total_rvrr_cycles_rank1: 0
+    total_rvrr_cycles_rank0: 0
+    total_rfm_cycles_rank1: 10911264
+    total_vrr_cycles_rank1: 0
+    total_cmd_energy_rank1: 2351181.6053750003
+    total_rrfm_cycles_rank1: 3696966
+    total_background_energy: 4814529.9634999996
+    idle_cycles_rank1: 1189509
+    total_cmd_energy: 4718347.4895000001
+    act_background_energy_rank1: 2361863.5784999998
+    idle_cycles_rank0: 1648870
+    total_energy: 9532877.4529999997
+    total_rfm_energy: 601675.35999999999
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 592872
+    controller_num_row_hits: 351648
+    controller_core_row_conflicts_0: 190819
+    controller_num_row_misses: 1010191
+    controller_core_row_misses_0: 576033
+    controller_core_row_hits_0: 342817
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 44062
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: RFMManager
+      rrfm_counter: 29163
+      rfm_counter: 52594
+
+
+

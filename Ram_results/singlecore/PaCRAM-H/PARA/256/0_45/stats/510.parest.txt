@@ -1,0 +1,132 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/510.parest
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.45
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 238
+nRFM1: 471
+nRRFM1: 293
+nRFMsb: 416
+nRRFMsb: 259
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 593570504
+  cycles_recorded_core_0: 168852997
+  memory_requests_recorded_core_0: 3729659
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 4080
+  llc_read_misses: 1723995
+  llc_read_access: 3377211
+  llc_write_misses: 0
+  llc_write_access: 356528
+  llc_eviction: 1719851
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 27649
+  total_num_read_requests: 1719914
+  memory_system_cycles: 63319874
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 48054938
+    total_energy_rank1: 4341149.5066875005
+    total_background_energy_rank1: 2374966.4128750004
+    pre_background_energy_rank0: 354913.04249999998
+    act_background_energy_rank0: 2023767.7472500002
+    total_energy_rank0: 4420941.1176250009
+    total_cmd_energy_rank0: 2042260.3278750004
+    pre_background_energy_rank1: 395703.65400000004
+    total_background_energy_rank0: 2378680.7897500005
+    total_vrr_energy: 7018.5946875
+    active_cycles_rank0: 49135484
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 50182.151249999995
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 1063208
+    total_rvrr_cycles_rank1: 6816558
+    total_rvrr_cycles_rank0: 7781886
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 978565
+    total_cmd_energy_rank1: 1966183.0938125001
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 4753647.2026250008
+    idle_cycles_rank1: 10482216
+    total_cmd_energy: 4008443.4216875006
+    act_background_energy_rank1: 1979262.7588750003
+    idle_cycles_rank0: 9401670
+    total_energy: 8762090.6243125014
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 41831
+    controller_num_row_hits: 1215476
+    controller_core_row_conflicts_0: 24927
+    controller_num_row_misses: 532085
+    controller_core_row_misses_0: 514932
+    controller_core_row_hits_0: 1204980
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 375955
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: PARA
+      rvrr_counter: 61338
+      vrr_counter: 5331
+
+
+

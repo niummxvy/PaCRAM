@@ -1,0 +1,60 @@
+Frontend:
+  Translation:
+    impl: RandomTranslation
+    max_addr: 17179869184
+  clock_ratio: 8
+  impl: BHO3
+  inst_window_depth: 128
+  llc_capacity_per_core: 2MB
+  llc_deserialization_filename: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//checkpoints/multicore/llcs/LLHH_51.llc.txt
+  llc_deserialize: true
+  llc_num_mshr_per_core: 16
+  num_expected_insts: 100000000
+  num_max_cycles: 500000000
+  traces:
+  - /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/526.blender
+  - /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/wc_map0
+  - /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/429.mcf
+  - /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/549.fotonik3d
+MemorySystem:
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+  BHDRAMController:
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+    RowPolicy:
+      cap: 4
+      impl: ClosedRowPolicy
+    impl: BHDRAMController
+    plugins:
+    - ControllerPlugin:
+        commands_to_count:
+        - ACT
+        - PRE
+        - VRR
+        impl: CommandCounter
+        path: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//../../Ram_results/multicore/default/Graphene/512//cmd_count/LLHH_51.cmd.count
+    - ControllerPlugin:
+        activation_threshold: 128
+        impl: Graphene
+        num_table_entries: 5434
+        reset_period_ns: 32000000
+  DRAM:
+    current:
+      preset: Default
+    drampower_enable: true
+    impl: DDR5-RVRR
+    latency_factor_rfc: 1.0
+    latency_factor_vrr: 1.0
+    org:
+      channel: 1
+      preset: DDR5_16Gb_x8
+      rank: 2
+    timing:
+      preset: DDR5_3200AN
+    voltage:
+      preset: Default
+  clock_ratio: 3
+  impl: BHDRAMSystem

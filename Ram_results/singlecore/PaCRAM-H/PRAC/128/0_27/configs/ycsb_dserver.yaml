@@ -1,0 +1,60 @@
+Frontend:
+  Translation:
+    impl: RandomTranslation
+    max_addr: 17179869184
+  clock_ratio: 8
+  impl: BHO3
+  inst_window_depth: 128
+  llc_capacity_per_core: 2MB
+  llc_deserialization_filename: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//checkpoints/singlecore/llcs/ycsb_dserver.llc.txt
+  llc_deserialize: true
+  llc_num_mshr_per_core: 16
+  num_expected_insts: 100000000
+  num_max_cycles: 500000000
+  traces:
+  - /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/ycsb_dserver
+MemorySystem:
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+  BHDRAMController:
+    BHScheduler:
+      impl: PRACScheduler
+    RefreshManager:
+      impl: AllBank
+    RowPolicy:
+      cap: 4
+      impl: ClosedRowPolicy
+    impl: PRACDRAMController
+    plugins:
+    - ControllerPlugin:
+        commands_to_count:
+        - ACT
+        - PRE
+        - VRR
+        impl: CommandCounter
+        path: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//../../Ram_results/singlecore/PaCRAM-H/PRAC/128/0_27//cmd_count/ycsb_dserver.cmd.count
+    - ControllerPlugin:
+        abo_delay_acts: 4
+        abo_recovery_refs: 4
+        abo_threshold: 112
+        impl: PRAC
+        pacram: true
+        pacram_set_period_ns: 1566660
+  DRAM:
+    PRAC: true
+    current:
+      preset: Default
+    drampower_enable: true
+    impl: DDR5-RVRR
+    latency_factor_rfc: 1.0
+    latency_factor_vrr: 0.27
+    org:
+      channel: 1
+      preset: DDR5_16Gb_x8
+      rank: 2
+    timing:
+      preset: DDR5_3200AN
+    voltage:
+      preset: Default
+  clock_ratio: 3
+  impl: BHDRAMSystem

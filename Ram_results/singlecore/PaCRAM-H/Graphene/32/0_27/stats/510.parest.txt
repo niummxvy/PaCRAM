@@ -1,0 +1,134 @@
+Trace ID - Name Mapping:
+name_trace_0: /home/user/Documents/Github/PaCRAM-openrouter-mini-002/Ram_scripts/ramulator_pacram//cputraces/510.parest
+[Ramulator::DDR5-VRR] nVRR: 383
+[Ramulator::DDR5-VRR] nRFM1: 471
+[Ramulator::DDR5-VRR] nRFMsb: 416
+latency_factor_vrr: 0.27
+latency_factor_rfc: 1
+Default Parameters: 
+nRFC1: 471
+Used Parameters: 
+nRAS: 52
+nRP: 24
+m_RH_radius: 2
+BRC: 2
+nVRR: 383
+nRVRR: 191
+nRFM1: 471
+nRRFM1: 235
+nRFMsb: 416
+nRRFMsb: 208
+nRFC1: 471
+
+PaCRAM initialized
+bank_num: 64
+row_num: 65536
+always_pcr: 0
+
+[Ramulator::BHO3] [info] Processor Heartbeat 10000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 20000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 30000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 40000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 50000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 60000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 70000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 80000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 90000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 100000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 110000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 120000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 130000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 140000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 150000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 160000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 170000000 cycles.
+[Ramulator::BHO3] [info] Processor Heartbeat 180000000 cycles.
+Frontend:
+  impl: BHO3
+  memory_access_cycles_recorded_core_0: 630703708
+  cycles_recorded_core_0: 181179074
+  memory_requests_recorded_core_0: 3729659
+  llc_mshr_blacklisted: 0
+  insts_recorded_core_0: 100000000
+  llc_mshr_unavailable: 2042
+  llc_read_misses: 1721957
+  llc_read_access: 3375173
+  llc_write_misses: 0
+  llc_write_access: 356528
+  llc_eviction: 1719851
+  num_expected_insts: 100000000
+  Translation:
+    impl: RandomTranslation
+
+
+MemorySystem:
+  impl: BHDRAMSystem
+  total_num_other_requests: 0
+  total_num_write_requests: 27649
+  total_num_read_requests: 1719915
+  memory_system_cycles: 67942153
+
+  DRAM:
+    impl: DDR5-RVRR
+    active_cycles_rank1: 51634095
+    total_energy_rank1: 4629859.9360000007
+    total_background_energy_rank1: 2548578.1198125002
+    pre_background_energy_rank0: 377701.77374999999
+    act_background_energy_rank0: 2174900.9126249999
+    total_energy_rank0: 4711101.7319374997
+    total_cmd_energy_rank0: 2158499.0455625001
+    pre_background_energy_rank1: 421898.83199999999
+    total_background_energy_rank0: 2552602.686375
+    total_vrr_energy: 47140.836875000001
+    active_cycles_rank0: 52804878
+    total_rfm_cycles_rank0: 0
+    total_rvrr_energy: 26269.065625000003
+    total_rrfm_cycles_rank0: 0
+    total_rrfm_energy: 0
+    total_vrr_cycles_rank0: 7255935
+    total_rvrr_cycles_rank1: 3560240
+    total_rvrr_cycles_rank0: 4081670
+    total_rfm_cycles_rank1: 0
+    total_vrr_cycles_rank1: 6457763
+    total_cmd_energy_rank1: 2081281.8161875
+    total_rrfm_cycles_rank1: 0
+    total_background_energy: 5101180.8061875002
+    idle_cycles_rank1: 11176128
+    total_cmd_energy: 4239780.8617500002
+    act_background_energy_rank1: 2126679.2878125003
+    idle_cycles_rank0: 10005345
+    total_energy: 9340961.6679375004
+    total_rfm_energy: 0
+  AddrMapper:
+    impl: RoBaRaCoCh_with_rit
+
+
+  BHDRAMController:
+    impl: BHDRAMController
+    id: Channel 0
+    controller_num_row_conflicts: 41366
+    controller_num_row_hits: 1206332
+    controller_core_row_conflicts_0: 24625
+    controller_num_row_misses: 541230
+    controller_core_row_misses_0: 523978
+    controller_core_row_hits_0: 1195935
+    BHScheduler:
+      impl: BHScheduler
+    RefreshManager:
+      impl: AllBank
+
+
+    RowPolicy:
+      impl: ClosedRowPolicy
+      num_close_reqs: 373341
+    ControllerPlugin:
+      impl: CommandCounter
+
+
+    ControllerPlugin:
+      impl: Graphene
+      rvrr_counter: 40010
+      vrr_counter: 35806
+
+
+
